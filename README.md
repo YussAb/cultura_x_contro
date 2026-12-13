@@ -41,7 +41,7 @@ vecchi ZIP, documentazione di sviluppo e test. Il comando non esegue commit, pus
 - `#cultura-contro` con tre segnaposto per le stampe, seguiti da Visione, Selezione, Storie, Eventi e Mappa.
 - `#bacheca`: mappa pubblica dei saluti, con ricerca della città e firma facoltativa.
 - `#onasty` con tre foto, Profilo, timeline «Le radici del mio suono», Video Session, Filosofia e barra dei link. Il vecchio `#artisti` resta valido.
-- `#mixcloud`: Foundation e Deep Cuts, con copertine e descrizioni IT/EN.
+- `#mixcloud`: schede Foundations, Deep Cuts, Breaks (in preparazione) e Altri, con riproduzione nella radio del sito.
 - `#soundcloud`: Beat Tape 1, Beat Tape 2, Random Jamz.
 - `#visione`, `#storie`: spazi ancora da popolare.
 - `#mappa`: Italia, Piemonte e province (`#mappa/piemonte/torino`, ecc.).
@@ -51,7 +51,7 @@ L’introduzione mostra Benvenuti → Cultura × Contro → Onasty e apre dirett
 Il tema iniziale è scuro. Su smartphone IT/EN è visibile a fianco di Home e del menu.
 Le gallerie affiancano le immagini su desktop e scorrono orizzontalmente su mobile.
 La radio Onasty resta disponibile durante la navigazione. Dopo Play riproduce in sequenza
-Deep Cuts, Foundation e Sade meets Erykha, poi ricomincia dal primo mix.
+Deep Cuts, Foundation Vol. 01, Sade meets Erykha e Foundation Vol. 02, poi ricomincia dal primo mix.
 
 ## Ingresso della ciurma e moduli
 

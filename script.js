@@ -87,6 +87,8 @@ const translations = {
     mix_player_error: "Impossibile caricare il mix. Riprova.",
     mix_play_here: "Ascolta nel player",
     mix_play_hint: "Mix caricato. Premi Play nel player per ascoltarlo.",
+    mix_series_label: "Serie Mixcloud",
+    mix_series_others: "Altri",
     board_title: "Bacheca",
     board_teaser: "Lascia un saluto sulla mappa.",
     board_intro: "Da dove ci ascolti? Scegli una città e lascia un saluto. Il tuo messaggio comparirà sulla mappa, insieme a quelli di chi è passato di qui. Puoi firmarti o lasciarlo in anonimo.",
@@ -310,6 +312,8 @@ const translations = {
     mix_player_error: "Could not load the mix. Try again.",
     mix_play_here: "Listen in the player",
     mix_play_hint: "Mix loaded. Press Play in the player to listen.",
+    mix_series_label: "Mixcloud series",
+    mix_series_others: "Others",
     board_title: "Guestbook",
     board_teaser: "Leave a greeting on the map.",
     board_intro: "Where are you listening from? Choose a city and leave a greeting. Your message will appear on the map alongside notes from others who stopped by. Sign it or leave it anonymously.",
@@ -1076,46 +1080,54 @@ window.addEventListener("pagehide", saveScrollPosition);
 window.addEventListener("popstate", applyRouteFromLocation);
 window.addEventListener("hashchange", applyRouteFromLocation);
 
-const rootsTimeline = document.querySelector('.roots-timeline');
-if (rootsTimeline) {
-  const stops = [...rootsTimeline.querySelectorAll('[role="tab"]')];
-  const releases = stops.map((stop) => document.getElementById(stop.getAttribute('aria-controls')));
+function initTabbedPanels(tabList, onSelect) {
+  if (!tabList) return;
+  const tabs = [...tabList.querySelectorAll('[role="tab"]')];
+  const panels = tabs.map((tab) => document.getElementById(tab.getAttribute('aria-controls')));
   let selectedIndex = -1;
-  const selectRelease = (index) => {
+  const selectTab = (index) => {
     if (index === selectedIndex) return;
-    rootsTimeline.style.setProperty('--roots-position', `${100 * (index + .5) / stops.length}%`);
-    stops.forEach((stop, position) => {
+    tabs.forEach((tab, position) => {
       const selected = position === index;
-      stop.setAttribute('aria-selected', String(selected));
-      stop.tabIndex = selected ? 0 : -1;
-      releases[position].hidden = !selected;
-      releases[position].classList.toggle('roots-release-entering', selected && selectedIndex >= 0);
+      tab.setAttribute('aria-selected', String(selected));
+      tab.tabIndex = selected ? 0 : -1;
+      panels[position].hidden = !selected;
     });
+    onSelect?.(index, selectedIndex, panels);
     selectedIndex = index;
   };
 
-  stops.forEach((stop, index) => {
-    releases[index].setAttribute('role', 'tabpanel');
-    releases[index].setAttribute('aria-labelledby', stop.id);
-    stop.addEventListener('click', () => selectRelease(index));
-    stop.addEventListener('keydown', (event) => {
+  tabs.forEach((tab, index) => {
+    panels[index].setAttribute('role', 'tabpanel');
+    panels[index].setAttribute('aria-labelledby', tab.id);
+    tab.addEventListener('click', () => selectTab(index));
+    tab.addEventListener('keydown', (event) => {
       const destinations = {
-        ArrowLeft: (index + stops.length - 1) % stops.length,
-        ArrowRight: (index + 1) % stops.length,
+        ArrowLeft: (index + tabs.length - 1) % tabs.length,
+        ArrowRight: (index + 1) % tabs.length,
         Home: 0,
-        End: stops.length - 1,
+        End: tabs.length - 1,
       };
       if (!Object.hasOwn(destinations, event.key)) return;
       event.preventDefault();
       const destination = destinations[event.key];
-      selectRelease(destination);
-      stops[destination].focus();
+      selectTab(destination);
+      tabs[destination].focus();
     });
   });
 
-  selectRelease(0);
-  rootsTimeline.hidden = false;
+  selectTab(0);
+  tabList.hidden = false;
 }
+
+const rootsTimeline = document.querySelector('.roots-timeline');
+initTabbedPanels(rootsTimeline, (index, previousIndex, panels) => {
+  rootsTimeline.style.setProperty('--roots-position', `${100 * (index + .5) / panels.length}%`);
+  panels.forEach((panel, position) => {
+    panel.classList.toggle('roots-release-entering', position === index && previousIndex >= 0);
+  });
+});
+initTabbedPanels(document.querySelector('[data-mixcloud-tabs]'));
 
 applyRouteFromLocation();
 if (getSectionFromLocation() === "map") {

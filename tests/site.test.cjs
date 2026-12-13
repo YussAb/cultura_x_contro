@@ -116,6 +116,35 @@ test('reopening the same route adds no duplicate Back entry', () => {
   site.api.setRoute('soundcloud-page'); site.api.setRoute(null);
   assert.equal(site.entries.length, 3);
 });
+
+test('Mixcloud tabs show one series at a time and support keyboard navigation', () => {
+  const { context } = loadSite();
+  const ids = ['mix-foundations', 'mix-deep-cuts', 'mix-breaks', 'mix-others'];
+  const panels = ids.map(() => ({ setAttribute() {} }));
+  context.document.getElementById = id => panels[ids.indexOf(id)];
+  const tabs = ids.map(id => ({
+    id: `tab-${id}`,
+    listeners: {},
+    getAttribute: () => id,
+    setAttribute(name, value) { this[name] = value; },
+    addEventListener(name, listener) { this.listeners[name] = listener; },
+    focus() { this.focused = true; }
+  }));
+  const tabList = { hidden: true, querySelectorAll: () => tabs };
+  vm.runInContext('initTabbedPanels', context)(tabList);
+  assert.equal(tabList.hidden, false);
+  assert.deepEqual(panels.map(panel => panel.hidden), [false, true, true, true]);
+
+  tabs[0].listeners.keydown({ key: 'ArrowRight', preventDefault() {} });
+  assert.deepEqual(panels.map(panel => panel.hidden), [true, false, true, true]);
+  assert.equal(tabs[1].focused, true);
+  assert.deepEqual(tabs.map(tab => tab.tabIndex), [-1, 0, -1, -1]);
+
+  tabs[2].listeners.click();
+  assert.deepEqual(panels.map(panel => panel.hidden), [true, true, false, true]);
+  assert.equal(tabs[2]['aria-selected'], 'true');
+});
+
 test('invalid email does not send a request', async () => {
   const site = loadSite(), target = form('newsletter', 'home', false);
   await submit(site, target);

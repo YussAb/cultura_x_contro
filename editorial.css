@@ -102,6 +102,30 @@ body.theme-purple .home-feature .home-card:nth-child(5) { --card-accent: #755a91
 :is(#mixcloud-page, #soundcloud-page, #selection) > .release-grid { gap: 12px; }
 :is(#mixcloud-page, #soundcloud-page, #selection) .release-card { border-color: var(--frame); }
 :is(#mixcloud-page, #soundcloud-page, #selection) .release-card:hover { border-color: var(--sage); }
+#mixcloud-page > .release-grid[hidden] { display: none; }
+.mixcloud-tabs:not([hidden]) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid var(--frame);
+}
+.mixcloud-tabs button {
+  min-height: 44px;
+  padding: 8px clamp(8px, 2vw, 18px);
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: transparent;
+  color: var(--muted);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+.mixcloud-tabs button:hover, .mixcloud-tabs [aria-selected="true"] { color: var(--text); }
+.mixcloud-tabs [aria-selected="true"] { border-bottom-color: var(--accent); }
+.mixcloud-tabs button:focus-visible { outline-offset: -2px; }
+.mix-series-intro { margin: 0 0 8px; }
+.mixcloud-placeholder { margin: 0; padding: 20px; border: 1px dashed var(--frame); color: var(--muted); }
 .soundcloud-release { display: flex; flex-direction: column; min-width: 0; }
 .soundcloud-release > .release-card { flex: 1; }
 .soundcloud-embed { display: block; width: 100%; border: 1px solid var(--frame); border-top: 0; }

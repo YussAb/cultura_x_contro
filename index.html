@@ -17,7 +17,7 @@
   <link rel="stylesheet" href="./styles.css?v=1">
   <link rel="stylesheet" href="./art-direction.css?v=roots-motion-5">
   <link rel="stylesheet" href="./map.css?v=muted-charcoal-1">
-  <link rel="stylesheet" href="./editorial.css?v=24">
+  <link rel="stylesheet" href="./editorial.css?v=27">
   <link rel="stylesheet" href="./bacheca.css">
 </head>
 <body>
@@ -286,28 +286,56 @@
         <article class="tab-panel" id="mixcloud-page" data-tab-panel>
           <div class="section-heading"><h2>Mixcloud</h2></div>
 
-          <section class="release-grid" aria-label="Mixcloud">
+          <div class="mixcloud-tabs" data-mixcloud-tabs role="tablist" aria-label="Serie Mixcloud" data-i18n-aria-label="mix_series_label" hidden>
+            <button type="button" id="mix-tab-foundations" role="tab" aria-controls="mix-foundations">Foundations</button>
+            <button type="button" id="mix-tab-deep-cuts" role="tab" aria-controls="mix-deep-cuts">Deep Cuts</button>
+            <button type="button" id="mix-tab-breaks" role="tab" aria-controls="mix-breaks">Breaks</button>
+            <button type="button" id="mix-tab-others" role="tab" aria-controls="mix-others" data-i18n="mix_series_others">Altri</button>
+          </div>
+
+          <section class="release-grid" id="mix-foundations" aria-label="Foundations">
+            <p class="mix-series-intro release-description mix-description">
+              <span class="mix-paragraph"><span data-i18n="foundation_line_2">Una selezione dalle radici profonde, tra sonorità calde, groove polverosi e ritmi ricchi di anima.</span> <span data-i18n="foundation_line_3">Dal jazz spirituale alle percussioni latine, un viaggio nei suoni che hanno gettato le basi per generazioni di groove.</span></span>
+            </p>
             <a class="release-card mix-release" data-radio-order="2" href="https://www.mixcloud.com/o_nastyyy/foundation-roots-grooves-vol-01/" target="_blank" rel="noopener noreferrer">
               <img class="release-cover" src="https://thumbnailer.mixcloud.com/unsafe/600x600/extaudio/a/0/7/1/085d-7ced-49ec-a7e1-353a2c8599b7" alt="" width="600" height="600" loading="lazy" decoding="async">
               <span class="release-copy">
                 <span class="release-title">Foundation — Roots &amp; Grooves Vol. 01</span>
-                <span class="release-description mix-description"><span class="mix-paragraph"><span data-i18n="foundation_line_2">Una selezione dalle radici profonde, tra sonorità calde, groove polverosi e ritmi ricchi di anima.</span> <span data-i18n="foundation_line_3">Dal jazz spirituale alle percussioni latine, un viaggio nei suoni che hanno gettato le basi per generazioni di groove.</span></span><span class="mix-paragraph"><strong data-i18n="deep_cuts_closing">Per gli appassionati, i cercatori di dischi e i curiosi.</strong></span></span>
                 <span class="resource-meta" data-i18n="selection_listen">Ascolta su Mixcloud</span>
               </span>
             </a>
+            <a class="release-card mix-release" data-radio-order="4" href="https://www.mixcloud.com/o_nastyyy/foundation-roots-grooves-vol-02/" target="_blank" rel="noopener noreferrer">
+              <img class="release-cover" src="https://thumbnailer.mixcloud.com/unsafe/300x300/extaudio/8/b/1/2/d345-3bc7-4e21-b543-f22322297a5b" alt="" width="300" height="300" loading="lazy" decoding="async">
+              <span class="release-copy">
+                <span class="release-title">Foundation — Roots &amp; Grooves Vol. 02</span>
+                <span class="resource-meta" data-i18n="selection_listen">Ascolta su Mixcloud</span>
+              </span>
+            </a>
+          </section>
+
+          <section class="release-grid" id="mix-deep-cuts" aria-label="Deep Cuts">
+            <p class="mix-series-intro release-description mix-description">
+              <span class="mix-paragraph"><span data-i18n="deep_cuts_line_1">Una selezione di gemme nascoste, sonorità ricche di anima, groove polverosi e ritmi non convenzionali.</span> <span data-i18n="deep_cuts_line_2">Ispirata agli angoli più profondi della cultura dance underground.</span></span>
+            </p>
             <a class="release-card mix-release" data-radio-order="1" href="https://www.mixcloud.com/o_nastyyy/deep-cuts-underground-selections-vol-01/" target="_blank" rel="noopener noreferrer">
               <img class="release-cover" src="https://thumbnailer.mixcloud.com/unsafe/600x600/extaudio/b/3/1/c/15f9-32ca-4d85-8295-2bff9f7308a8" alt="" width="600" height="600" loading="lazy" decoding="async">
               <span class="release-copy">
                 <span class="release-title">Deep Cuts — Underground Selections Vol. 01</span>
-                <span class="release-description mix-description"><span class="mix-paragraph"><span data-i18n="deep_cuts_line_1">Una selezione di gemme nascoste, sonorità ricche di anima, groove polverosi e ritmi non convenzionali.</span> <span data-i18n="deep_cuts_line_2">Ispirata agli angoli più profondi della cultura dance underground.</span></span><span class="mix-paragraph"><strong data-i18n="deep_cuts_closing">Per gli appassionati, i cercatori di dischi e i curiosi.</strong></span></span>
                 <span class="resource-meta" data-i18n="selection_listen">Ascolta su Mixcloud</span>
               </span>
             </a>
+          </section>
+
+          <section class="release-grid" id="mix-breaks" aria-label="Breaks">
+            <p class="mixcloud-placeholder" data-i18n="work_in_progress">Lavori in corso</p>
+          </section>
+
+          <section class="release-grid" id="mix-others" aria-label="Altri" data-i18n-aria-label="mix_series_others">
             <a class="release-card mix-release" data-radio-order="3" href="https://www.mixcloud.com/o_nastyyy/sade-meets-erykha/" target="_blank" rel="noopener noreferrer">
               <img class="release-cover" src="https://thumbnailer.mixcloud.com/unsafe/600x600/extaudio/a/3/6/3/2475-8cf2-4fb3-87bd-086b0b7da1a6" alt="" width="600" height="600" loading="lazy" decoding="async">
               <span class="release-copy">
                 <span class="release-title">Sade meets Erykha</span>
-                <span class="release-description mix-description"><span class="mix-paragraph" data-i18n="sade_mix_intro">Sade incontra Erykah Badu tra groove ricchi di anima, ritmi profondi, voci vellutate e atmosfere neo-soul senza tempo.</span><span class="mix-paragraph" data-i18n="sade_mix_closing">Due regine del soul, un unico viaggio. Rilassato, sensuale e pieno di stile.</span></span>
+                <span class="release-description mix-description"><span data-i18n="sade_mix_intro">Sade incontra Erykah Badu tra groove ricchi di anima, ritmi profondi, voci vellutate e atmosfere neo-soul senza tempo.</span> <span data-i18n="sade_mix_closing">Due regine del soul, un unico viaggio. Rilassato, sensuale e pieno di stile.</span></span>
                 <span class="resource-meta" data-i18n="selection_listen">Ascolta su Mixcloud</span>
               </span>
             </a>
@@ -795,7 +823,7 @@
   <script src="./map-data.js"></script>
   <script src="./map.js"></script>
   <script src="./bacheca.js"></script>
-  <script src="./script.js?v=roots-motion-9"></script>
+  <script src="./script.js?v=roots-motion-10"></script>
   <script src="https://widget.mixcloud.com/media/js/widgetApi.js" defer></script>
   <script src="./mix-player.js?v=3" defer></script>
 </body>
