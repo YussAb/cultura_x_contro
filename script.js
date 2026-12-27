@@ -43,12 +43,13 @@ try {
     if (sessionStorage.getItem(storageKey) === 'yes') unlockedGates.add(id);
   }
 } catch {}
-const cultureSections = ['culture', 'vision', 'stories', 'selection', 'events', 'merch-page', 'manifesto-page', 'map'];
+const cultureSections = ['culture', 'vision', 'take-five-soundsystem', 'stories', 'selection', 'events', 'merch-page', 'manifesto-page', 'map'];
 const resolveSectionAccess = (id) => !unlockedGates.has('culture') && cultureSections.includes(id) ? 'culture' : id;
 
 const sectionHashById = {
   culture: "cultura-contro",
   vision: "visione",
+  "take-five-soundsystem": "take-five-soundsystem",
   stories: "storie",
   selection: "selezione",
   "mixcloud-page": "mixcloud",
@@ -159,6 +160,7 @@ const translations = {
     soundcloud_listen: "Ascolta su SoundCloud ↗",
     vision_title: "Visione",
     vision_intro: "Uno spazio da sviluppare.",
+    take_five_subtitle: "Cultura del suono e ascolto collettivo",
     selection_title: "Selezione",
     selection_listen: "Ascolta su Mixcloud",
     mixcloud_recording_intro: "A volte un passaggio è un po’ ruvido, altre il ritmo oscilla. Registro questi mix d’istinto e scelgo di lasciare dentro anche le imperfezioni. Perché in un mondo ossessionato dalla perfezione, preferisco che la musica conservi qualcosa di profondamente umano.",
@@ -385,6 +387,7 @@ const translations = {
     soundcloud_listen: "Listen on SoundCloud ↗",
     vision_title: "Vision",
     vision_intro: "A space to be developed.",
+    take_five_subtitle: "Sound culture and collective listening",
     selection_title: "Selection",
     selection_listen: "Listen on Mixcloud",
     mixcloud_recording_intro: "Sometimes a transition is a little rough. Other times the rhythm wavers. I record these mixes by feel and choose to leave the imperfections in. Because in a world obsessed with perfection, I’d rather keep something deeply human in the music.",
