@@ -62,8 +62,10 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 3px solid 
 .home-quote h1 { font-style: italic; }
 .home-quote-line { display: block; text-wrap: balance; overflow-wrap: anywhere; }
 .home-quote strong { font-weight: 900; }
-.home-quote-closing { font-size: .91em; }
-.home-quote figcaption { margin-top: 12px; color: var(--muted); font-size: 12px; }
+.home-quote figcaption { margin-top: 12px; color: var(--muted); font-size: 12px; text-transform: uppercase; }
+@media (max-width: 640px) {
+  .home-hero .home-quote h1 { font-size: clamp(1.5rem, 8vw, 3rem); }
+}
 .hero-text { max-width: 33ch; font-size: 16px; line-height: 1.6; color: var(--muted); }
 .hero-cta { display: inline-flex; align-items: center; justify-content: space-between; gap: 35px; padding: 16px 20px; margin: 28px 0 42px; border: 2px solid var(--text); border-radius: 0; background: var(--text); color: var(--bg); font: 700 12px var(--font-body); text-transform: uppercase; cursor: pointer; box-shadow: 4px 4px 0 #827564; transition: transform .18s, box-shadow .18s; }
 .hero-cta:hover { transform: translate(2px, 2px); box-shadow: 2px 2px 0 #827564; }

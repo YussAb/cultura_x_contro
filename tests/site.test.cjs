@@ -169,6 +169,15 @@ test('access requests are separate from newsletter subscriptions', async () => {
   assert.equal(new URLSearchParams(site.calls[0][1].body).get('form-name'), 'crew-access');
   assert.equal(target.feedback.textContent, site.api.translations.it.gate_request_success);
 });
+test('Cultura Contro sends event waitlist signups to a separate form', async () => {
+  const site = loadSite();
+  const target = form('event-waitlist', 'culture');
+  await submit(site, target);
+  const fields = new URLSearchParams(site.calls[0][1].body);
+  assert.equal(fields.get('form-name'), 'event-waitlist');
+  assert.equal(fields.get('source_section'), 'culture');
+  assert.equal(target.feedback.textContent, site.api.translations.it.event_waitlist_success);
+});
 test('server failure preserves email and re-enables submit', async () => {
   const site = loadSite(), target = form(); site.context.fetch = async () => ({ ok: false });
   await submit(site, target); assert.notEqual(target.wasReset, true);

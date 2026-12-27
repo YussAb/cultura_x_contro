@@ -15,7 +15,7 @@
     rel="stylesheet"
   >
   <link rel="stylesheet" href="./styles.css?v=1">
-  <link rel="stylesheet" href="./art-direction.css?v=roots-motion-5">
+  <link rel="stylesheet" href="./art-direction.css?v=quote-four-lines-2">
   <link rel="stylesheet" href="./map.css?v=muted-charcoal-1">
   <link rel="stylesheet" href="./editorial.css?v=30">
   <link rel="stylesheet" href="./bacheca.css">
@@ -47,7 +47,7 @@
       </div>
       <section class="mix-player" data-mix-player aria-label="Radio Onasty" data-i18n-aria-label="mix_player_label">
         <div class="mix-player-bar">
-          <iframe data-mix-widget title="Mixcloud" height="60" allow="autoplay https://www.mixcloud.com https://player-widget.mixcloud.com" src="https://www.mixcloud.com/widget/iframe/?mini=1&amp;hide_tracklist=1&amp;light=0&amp;feed=%2Fo_nastyyy%2Fdeep-cuts-underground-selections-vol-01%2F"></iframe>
+          <iframe data-mix-widget title="Mixcloud" height="60" allow="autoplay https://www.mixcloud.com https://player-widget.mixcloud.com" src="https://www.mixcloud.com/widget/iframe/?mini=1&amp;hide_tracklist=1&amp;light=0&amp;feed=%2Fo_nastyyy%2Fdeep-cuts-underground-selections-vol-02%2F"></iframe>
           <div class="mix-player-controls" data-mix-controls hidden>
             <button type="button" data-mix-previous aria-label="Mix precedente" data-i18n-aria-label="mix_previous_label">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h2v14H6zm12 0L8 12l10 7z"/></svg>
@@ -126,12 +126,13 @@
           <figure class="hero-copy home-quote">
             <blockquote>
               <h1>
-                <span class="home-quote-line"><strong><em data-i18n="home_quote_disobedience">L'atto di disobbedienza</em></strong>,</span>
-                <span class="home-quote-line"><span data-i18n="home_quote_as">in quanto </span><strong data-i18n="home_quote_act">atto</strong> <span data-i18n="home_quote_of">di </span><em data-i18n="home_quote_freedom">libertà</em>,</span>
-                <span class="home-quote-line home-quote-closing" data-i18n="home_quote_end">è l'inizio della ragione.</span>
+                <span class="home-quote-line"><strong data-i18n="home_quote_line_1">La vera perfezione sembra</strong></span>
+                <span class="home-quote-line"><strong data-i18n="home_quote_line_2">imperfetta,</strong></span>
+                <span class="home-quote-line home-quote-closing" data-i18n="home_quote_line_3">Eppure è perfettamente</span>
+                <span class="home-quote-line home-quote-closing" data-i18n="home_quote_line_4">Se stessa.</span>
               </h1>
             </blockquote>
-            <figcaption>Erich Fromm.</figcaption>
+            <figcaption>Lao Tzu, <cite>Tao Te Ching</cite>, <span data-i18n="home_quote_chapter">cap. 45</span></figcaption>
           </figure>
         </div>
             <div class="home-newsletter">
@@ -213,6 +214,21 @@
               <span class="home-card-text" data-i18n="home_map_text">Luoghi, persone e connessioni. La prima tappa è il Piemonte.</span>
             </button>
           </section>
+          <section class="newsletter-cta">
+            <p class="newsletter-cta-label" data-i18n="event_waitlist_label">Lista d’attesa</p>
+            <h3 data-i18n="event_waitlist_title">Ci vediamo al prossimo evento?</h3>
+            <p data-i18n="event_waitlist_intro">Lascia la tua email. Ti scriveremo quando ci saranno novità sui prossimi eventi di Cultura Contro.</p>
+            <form class="newsletter-form" name="event-waitlist" method="POST" data-netlify="true" netlify-honeypot="company" novalidate data-newsletter-source="culture">
+              <input type="hidden" name="form-name" value="event-waitlist">
+              <input type="hidden" name="lang" value="it">
+              <input type="hidden" name="source_section" value="culture">
+              <input class="sr-only" type="text" name="company" aria-hidden="true" tabindex="-1" autocomplete="off">
+              <label class="sr-only" for="culture-waitlist-email">Email</label>
+              <input id="culture-waitlist-email" name="email" type="email" placeholder="Inserisci la tua email" data-i18n-placeholder="email_placeholder" autocomplete="email" inputmode="email" maxlength="254" required>
+              <button type="submit" data-i18n="subscribe">Iscriviti</button>
+              <p class="form-feedback" aria-live="polite"></p>
+            </form>
+          </section>
           </div>
         </article>
 
@@ -266,7 +282,6 @@
           <div class="section-heading">
             <h2>Mixcloud</h2>
             <img class="music-intro-image" src="./assets/mixcloud-dj-vinyl.png" width="1254" height="1254" loading="lazy" decoding="async" alt="Illustrazione di un DJ che suona vinili sul palco." data-i18n-aria-label="mixcloud_dj_image_alt">
-            <p class="release-description mix-description" data-i18n="mixcloud_recording_intro">A volte un passaggio è un po’ ruvido, altre il ritmo oscilla. Registro questi mix d’istinto e scelgo di lasciare dentro anche le imperfezioni. Perché in un mondo ossessionato dalla perfezione, preferisco che la musica conservi qualcosa di profondamente umano.</p>
           </div>
 
           <div class="mixcloud-tabs" data-mixcloud-tabs role="tablist" aria-label="Serie Mixcloud" data-i18n-aria-label="mix_series_label" hidden>
@@ -280,7 +295,7 @@
             <p class="mix-series-intro release-description mix-description">
               <span class="mix-paragraph"><span data-i18n="foundation_line_2">Una selezione dalle radici profonde, tra sonorità calde, groove polverosi e ritmi ricchi di anima.</span> <span data-i18n="foundation_line_3">Dal jazz spirituale alle percussioni latine, un viaggio nei suoni che hanno gettato le basi per generazioni di groove.</span></span>
             </p>
-            <a class="release-card mix-release" data-radio-order="2" href="https://www.mixcloud.com/o_nastyyy/foundation-roots-grooves-vol-01/" target="_blank" rel="noopener noreferrer">
+            <a class="release-card mix-release" data-radio-order="3" href="https://www.mixcloud.com/o_nastyyy/foundation-roots-grooves-vol-01/" target="_blank" rel="noopener noreferrer">
               <img class="release-cover" src="https://thumbnailer.mixcloud.com/unsafe/600x600/extaudio/a/0/7/1/085d-7ced-49ec-a7e1-353a2c8599b7" alt="" width="600" height="600" loading="lazy" decoding="async">
               <span class="release-copy">
                 <span class="release-title">Foundation — Roots &amp; Grooves Vol. 01</span>
@@ -300,14 +315,14 @@
             <p class="mix-series-intro release-description mix-description">
               <span class="mix-paragraph"><span data-i18n="deep_cuts_line_1">Una selezione di gemme nascoste, sonorità ricche di anima, groove polverosi e ritmi non convenzionali.</span> <span data-i18n="deep_cuts_line_2">Ispirata agli angoli più profondi della cultura dance underground.</span></span>
             </p>
-            <a class="release-card mix-release" data-radio-order="1" href="https://www.mixcloud.com/o_nastyyy/deep-cuts-underground-selections-vol-01/" target="_blank" rel="noopener noreferrer">
+            <a class="release-card mix-release" data-radio-order="2" href="https://www.mixcloud.com/o_nastyyy/deep-cuts-underground-selections-vol-01/" target="_blank" rel="noopener noreferrer">
               <img class="release-cover" src="https://thumbnailer.mixcloud.com/unsafe/600x600/extaudio/b/3/1/c/15f9-32ca-4d85-8295-2bff9f7308a8" alt="" width="600" height="600" loading="lazy" decoding="async">
               <span class="release-copy">
                 <span class="release-title">Deep Cuts — Underground Selections Vol. 01</span>
                 <span class="resource-meta" data-i18n="selection_listen">Ascolta su Mixcloud</span>
               </span>
             </a>
-            <a class="release-card mix-release" data-radio-order="5" href="https://www.mixcloud.com/o_nastyyy/deep-cuts-underground-selections-vol-02/" target="_blank" rel="noopener noreferrer">
+            <a class="release-card mix-release" data-radio-order="1" href="https://www.mixcloud.com/o_nastyyy/deep-cuts-underground-selections-vol-02/" target="_blank" rel="noopener noreferrer">
               <img class="release-cover" src="https://thumbnailer.mixcloud.com/unsafe/600x600/extaudio/8/5/4/1/421b-02c4-458a-8d13-18ebb0ea4ddc" alt="" width="600" height="600" loading="lazy" decoding="async">
               <span class="release-copy">
                 <span class="release-title">Deep Cuts — Underground Selections Vol. 02</span>
@@ -333,7 +348,7 @@
 
           <section class="newsletter-cta">
             <p class="newsletter-cta-label" data-i18n="cta_label">Newsletter</p>
-            <h3 data-i18n="cta_title">Iscriviti per costruire qualcosa di forte fuori dalle logiche di mercato.</h3>
+            <h3 data-i18n="cta_title">Iscriviti per costruire qualcosa di forte, fuori dalle logiche prestabilite.</h3>
             <p data-i18n="cta_shared_text">Lascia la tua email e continua il viaggio con noi. Ci sarà da divertirsi.</p>
             <form class="newsletter-form" name="newsletter" method="POST" novalidate data-newsletter-source="mixcloud">
               <input type="hidden" name="form-name" value="newsletter">
@@ -398,7 +413,7 @@
 
           <section class="newsletter-cta">
             <p class="newsletter-cta-label" data-i18n="cta_label">Newsletter</p>
-            <h3 data-i18n="cta_title">Iscriviti per costruire qualcosa di forte fuori dalle logiche di mercato.</h3>
+            <h3 data-i18n="cta_title">Iscriviti per costruire qualcosa di forte, fuori dalle logiche prestabilite.</h3>
             <p data-i18n="cta_shared_text">Lascia la tua email e continua il viaggio con noi. Ci sarà da divertirsi.</p>
             <form class="newsletter-form" name="newsletter" method="POST" novalidate data-newsletter-source="soundcloud">
               <input type="hidden" name="form-name" value="newsletter">
@@ -519,7 +534,7 @@
 
           <section class="newsletter-cta">
             <p class="newsletter-cta-label" data-i18n="cta_label">Newsletter</p>
-            <h3 data-i18n="cta_title">Iscriviti per costruire qualcosa di forte fuori dalle logiche di mercato.</h3>
+            <h3 data-i18n="cta_title">Iscriviti per costruire qualcosa di forte, fuori dalle logiche prestabilite.</h3>
             <p data-i18n="cta_shared_text">Lascia la tua email e continua il viaggio con noi. Ci sarà da divertirsi.</p>
             <form class="newsletter-form" name="newsletter" method="POST" novalidate data-newsletter-source="manifesto">
               <input type="hidden" name="form-name" value="newsletter">
@@ -576,7 +591,7 @@
 
           <section class="newsletter-cta">
             <p class="newsletter-cta-label" data-i18n="cta_label">Newsletter</p>
-            <h3 data-i18n="cta_title">Iscriviti per costruire qualcosa di forte fuori dalle logiche di mercato.</h3>
+            <h3 data-i18n="cta_title">Iscriviti per costruire qualcosa di forte, fuori dalle logiche prestabilite.</h3>
             <p data-i18n="cta_shared_text">Lascia la tua email e continua il viaggio con noi. Ci sarà da divertirsi.</p>
             <form class="newsletter-form" name="newsletter" method="POST" novalidate data-newsletter-source="events">
               <input type="hidden" name="form-name" value="newsletter">
@@ -791,7 +806,7 @@
 
           <section class="newsletter-cta">
             <p class="newsletter-cta-label" data-i18n="cta_label">Newsletter</p>
-            <h3 data-i18n="cta_title">Iscriviti per costruire qualcosa di forte fuori dalle logiche di mercato.</h3>
+            <h3 data-i18n="cta_title">Iscriviti per costruire qualcosa di forte, fuori dalle logiche prestabilite.</h3>
             <p data-i18n="cta_shared_text">Lascia la tua email e continua il viaggio con noi. Ci sarà da divertirsi.</p>
             <form class="newsletter-form" name="newsletter" method="POST" novalidate data-newsletter-source="artists">
               <input type="hidden" name="form-name" value="newsletter">
@@ -826,7 +841,7 @@
   <script src="./map-data.js"></script>
   <script src="./map.js"></script>
   <script src="./bacheca.js"></script>
-  <script src="./script.js?v=music-intro-2"></script>
+  <script src="./script.js?v=newsletter-copy-4"></script>
   <script src="https://widget.mixcloud.com/media/js/widgetApi.js" defer></script>
   <script src="./mix-player.js?v=3" defer></script>
 </body>
