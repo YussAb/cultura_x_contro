@@ -126,6 +126,12 @@ body.theme-purple .home-feature .home-card:nth-child(5) { --card-accent: #755a91
 .mixcloud-tabs button:focus-visible { outline-offset: -2px; }
 .mix-series-intro { margin: 0 0 8px; }
 .mixcloud-placeholder { margin: 0; padding: 20px; border: 1px dashed var(--frame); color: var(--muted); }
+.music-intro-image {
+  display: block;
+  width: min(100%, 680px);
+  height: auto;
+  margin-top: clamp(16px, 3vw, 28px);
+}
 .soundcloud-release { display: flex; flex-direction: column; min-width: 0; }
 .soundcloud-release > .release-card { flex: 1; }
 .soundcloud-embed { display: block; width: 100%; border: 1px solid var(--frame); border-top: 0; }

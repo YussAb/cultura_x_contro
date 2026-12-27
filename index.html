@@ -17,7 +17,7 @@
   <link rel="stylesheet" href="./styles.css?v=1">
   <link rel="stylesheet" href="./art-direction.css?v=roots-motion-5">
   <link rel="stylesheet" href="./map.css?v=muted-charcoal-1">
-  <link rel="stylesheet" href="./editorial.css?v=28">
+  <link rel="stylesheet" href="./editorial.css?v=30">
   <link rel="stylesheet" href="./bacheca.css">
 </head>
 <body>
@@ -192,6 +192,10 @@
           <div class="culture-content" data-culture-content hidden inert tabindex="-1">
           <img class="culture-poster" src="./assets/cultura-contro-take-five.png" width="1122" height="1402" loading="lazy" decoding="async" lang="it" alt="Take Five, Cultura Contro. Spazio libero in cui celebrare la vita. TBA. Richiesta partecipazione attiva.">
           <section class="home-grid culture-grid" aria-label="Sezioni di Cultura Contro" data-i18n-aria-label="culture_sections_label">
+            <button class="home-card" type="button" data-tab-target="take-five-soundsystem">
+              <span class="home-card-title">TAKE FIVE SOUNDSYSTEM</span>
+              <span class="home-card-text" data-i18n="take_five_subtitle">Cultura del suono e ascolto collettivo</span>
+            </button>
             <button class="home-card" type="button" data-tab-target="events">
               <span class="home-card-title" data-i18n="home_events_title">Eventi</span>
               <span class="home-card-text" data-i18n="home_events_text">Iscriviti alla newsletter per restare aggiornato sui prossimi appuntamenti.</span>
@@ -199,10 +203,6 @@
             <button class="home-card" type="button" data-tab-target="vision">
               <span class="home-card-title" data-i18n="vision_title">Visione</span>
               <span class="home-card-text" data-i18n="vision_intro">Uno spazio da sviluppare.</span>
-            </button>
-            <button class="home-card" type="button" data-tab-target="take-five-soundsystem">
-              <span class="home-card-title">TAKE FIVE SOUNDSYSTEM</span>
-              <span class="home-card-text" data-i18n="take_five_subtitle">Cultura del suono e ascolto collettivo</span>
             </button>
             <button class="home-card" type="button" data-tab-target="stories">
               <span class="home-card-title" data-i18n="stories_title">Storie</span>
@@ -265,6 +265,7 @@
         <article class="tab-panel" id="mixcloud-page" data-tab-panel>
           <div class="section-heading">
             <h2>Mixcloud</h2>
+            <img class="music-intro-image" src="./assets/mixcloud-dj-vinyl.png" width="1254" height="1254" loading="lazy" decoding="async" alt="Illustrazione di un DJ che suona vinili sul palco." data-i18n-aria-label="mixcloud_dj_image_alt">
             <p class="release-description mix-description" data-i18n="mixcloud_recording_intro">A volte un passaggio è un po’ ruvido, altre il ritmo oscilla. Registro questi mix d’istinto e scelgo di lasciare dentro anche le imperfezioni. Perché in un mondo ossessionato dalla perfezione, preferisco che la musica conservi qualcosa di profondamente umano.</p>
           </div>
 
@@ -348,7 +349,11 @@
         </article>
 
         <article class="tab-panel" id="soundcloud-page" data-tab-panel>
-          <div class="section-heading"><h2>SoundCloud</h2></div>
+          <div class="section-heading">
+            <h2>SoundCloud</h2>
+            <img class="music-intro-image" src="./assets/soundcloud-beatmaker-studio.png" width="1448" height="1086" loading="lazy" decoding="async" alt="Illustrazione di un beatmaker in studio, tra vinili, sampler e tastiere." data-i18n-aria-label="soundcloud_studio_image_alt">
+            <p class="release-description mix-description" data-i18n="soundcloud_recording_intro">Campiono vinili e costruisco i miei beat soprattutto con l’SP-404MKII e l’EP-40 Riddim Supertone, con un pizzico di Minilogue XD e di Yamaha Reface CP. Lavoro senza computer, così ogni strumento mantiene il suo carattere e lascia la propria impronta nel beat.</p>
+          </div>
           <section class="release-grid" aria-label="SoundCloud releases" data-i18n-aria-label="soundcloud_releases_label">
             <article class="soundcloud-release">
               <a class="release-card" href="https://soundcloud.com/yuss-814142671/sets/onastyyy_beat_tape_1" target="_blank" rel="noopener noreferrer">
@@ -821,7 +826,7 @@
   <script src="./map-data.js"></script>
   <script src="./map.js"></script>
   <script src="./bacheca.js"></script>
-  <script src="./script.js?v=take-five-2"></script>
+  <script src="./script.js?v=music-intro-2"></script>
   <script src="https://widget.mixcloud.com/media/js/widgetApi.js" defer></script>
   <script src="./mix-player.js?v=3" defer></script>
 </body>
